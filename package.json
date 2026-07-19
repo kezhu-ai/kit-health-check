@@ -1,0 +1,26 @@
+{
+  "name": "kit-health-check",
+  "version": "0.1.0",
+  "description": "Audit a multi-repo open-source kit: stars, last commit, open issues, license. Outputs a Markdown health report. Zero deps (Node 18+ stdlib only).",
+  "main": "src/index.js",
+  "bin": {
+    "kit-health-check": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "github",
+    "audit",
+    "health-check",
+    "open-source",
+    "cli"
+  ],
+  "author": "kezhu-ai",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {},
+  "type": "commonjs"
+}
